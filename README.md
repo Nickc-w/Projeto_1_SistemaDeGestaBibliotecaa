@@ -18,3 +18,5 @@ de datas e limites.
   
 5. Consulta de Livros: Permitir que usuários pesquisem livros por título, autor ou
 categoria.
+
+6. Autores: Para permitir múltiplos autores por livro. ID do autor (PK), Nome do autor
